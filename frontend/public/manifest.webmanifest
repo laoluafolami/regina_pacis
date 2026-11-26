@@ -1,0 +1,23 @@
+{
+  "name": "Regina Pacis Building Fund",
+  "short_name": "Regina Pacis",
+  "description": "Raise the new church at Regina Pacis Catholic Church",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14261d",
+  "theme_color": "#14261d",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "212x212",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
