@@ -1,0 +1,11 @@
+environment          = "prod"
+azure_region         = "Central US"
+app_name             = "rpbf"
+cost_center          = "CC-001"
+database_tier        = "Standard"
+database_sku         = "S0"
+backup_retention_days = 35
+app_service_tier     = "B2"
+min_instances        = 2
+max_instances        = 5
+vnet_address_space   = ["10.0.0.0/16"]
